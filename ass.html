@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketing Mix Case Study – Amal Jyothi College of Engineering</title>
+<link rel="icon" href="https://www.ajce.in/img/favicon.ico" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#06345c;
+    --primary-dark:#02213c;
+    --accent:#f5a623;
+    --bg-light:#f3f5f9;
+    --text-main:#1b2430;
+    --text-muted:#5f6b7a;
+    --border-soft:#e0e5ef;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body.gradient-bg{
+  background: linear-gradient(135deg, #ffffff, #dbeeff, #ffffff);
+  background-size: 200% 200%;
+  animation: calmWave 6s linear infinite;
+}
+
+@keyframes calmWave {
+  to {
+    background-position: 200% 200%;
+  }
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    color:var(--text-main);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{
+    font-family:'Playfair Display',arial;
+    color:var(--primary-dark);
+    letter-spacing:0.02em;
+}
+
+.scroll-progress{
+    position:fixed;
+    top:0;
+    left:0;
+    height:4px;
+    width:0;
+    background:linear-gradient(90deg,var(--accent),var(--primary));
+    z-index:2000;
+}
+
+nav{
+    position:fixed;
+    top:18px;
+    left:50%;
+    transform:translateX(-50%);
+    width:94%;
+    max-width:1100px;
+    background:rgba(255,255,255,0.96);
+    border-radius:999px;
+    padding:0.7rem 1.6rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    border:1px solid rgba(255,255,255,0.7);
+    backdrop-filter:blur(16px);
+}
+nav strong{
+    font-weight:600;
+    font-size:0.98rem;
+    color:var(--primary-dark);
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:1.4rem;
+}
+nav a{
+    text-decoration:none;
+    color:var(--text-muted);
+    font-weight:500;
+    font-size:0.9rem;
+    padding:0.4rem 0.8rem;
+    border-radius:999px;
+    transition:color 0.2s ease,background-color 0.2s ease,transform 0.15s ease;
+}
+nav a:hover{
+    background-color:rgba(6,52,92,0.06);
+    color:var(--primary-dark);
+    transform:translateY(-1px);
+}
+
+.hero{
+    height:100vh;
+    min-height:520px;
+    background:
+        linear-gradient(135deg,rgba(2,33,60,0.88),rgba(6,52,92,0.72)),
+        url("https://www.adorama.com/alc/wp-content/uploads/2016/06/pexels-pixabay-267885.jpg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:0 1.5rem;
+}
+.hero h1{
+    font-size:3.1rem;
+    color:#ffffff;
+    line-height:1.2;
+}
+.hero p{
+    font-size:1.2rem;
+    margin-top:1.1rem;
+    color:rgba(255,255,255,0.88);
+}
+
+main{
+    max-width:1120px;
+    margin:auto;
+    padding:4.5rem 1.5rem 4rem;
+}
+section{
+    margin-bottom:5.5rem;
+}
+.section-header{
+    text-align:center;
+    margin-bottom:2.4rem;
+}
+.section-header h2{
+    font-size:1.9rem;
+}
+
+.glass-card{
+    background:rgba(255,255,255,0.9);
+    backdrop-filter:blur(18px);
+    padding:2.1rem 2.2rem;
+    border-radius:20px;
+    box-shadow:0 18px 40px rgba(15,23,42,0.08);
+    border:1px solid rgba(255,255,255,0.9);
+}
+.glass-card p{
+    color:var(--text-muted);
+    font-size:0.98rem;
+}
+
+.mix-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:2rem;
+}
+
+.styled-list{
+    list-style:none;
+    margin-top:1rem;
+}
+.styled-list li{
+    padding-left:1.5rem;
+    position:relative;
+    margin-bottom:0.55rem;
+    color:var(--text-main);
+    font-size:0.96rem;
+}
+.styled-list li::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0.55rem;
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--primary));
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:1.2rem;
+    background:#ffffff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 10px 28px rgba(15,23,42,0.06);
+}
+th,td{
+    padding:0.9rem 1.1rem;
+    border-bottom:1px solid var(--border-soft);
+    text-align:left;
+    font-size:0.92rem;
+}
+th{
+    background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+    color:#ffffff;
+    font-weight:600;
+}
+tr:last-child td{
+    border-bottom:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+.glass-card img{
+    border-radius:14px;
+    margin-top:1.2rem;
+    box-shadow:0 12px 34px rgba(15,23,42,0.28);
+}
+iframe{
+    margin-top:1.1rem;
+    border-radius:14px;
+    border:none;
+    box-shadow:0 14px 36px rgba(15,23,42,0.18);
+}
+
+footer{
+    background:var(--primary-dark);
+    color:white;
+    text-align:center;
+    padding:2.6rem 1.5rem 2.3rem;
+    margin-top:1rem;
+    border-top:1px solid rgba(255,255,255,0.08);
+}
+footer p{
+    margin-bottom:0.4rem;
+    font-size:0.9rem;
+    color:rgba(255,255,255,0.88);
+}
+footer a{
+    color:var(--accent);
+    text-decoration:none;
+    margin:0 10px;
+    font-size:0.9rem;
+    font-weight:500;
+}
+footer a:hover{
+    text-decoration:underline;
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(26px);
+    transition:opacity 0.7s ease,transform 0.7s ease;
+}
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:0.5rem;
+        padding:0.7rem 1.2rem;
+    }
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:0.8rem;
+    }
+    .hero{
+        height:82vh;
+        padding-top:4.5rem;
+    }
+    .hero h1{
+        font-size:2.25rem;
+    }
+    .hero p{
+        font-size:1rem;
+    }
+    main{
+        padding-top:3.5rem;
+    }
+    .glass-card{
+        padding:1.6rem 1.5rem;
+    }
+}
+
+@media(max-width:480px){
+    nav strong{
+        font-size:0.82rem;
+    }
+    nav a{
+        font-size:0.82rem;
+        padding:0.32rem 0.7rem;
+    }
+}
+</style>
+</head>
+
+<body class="gradient-bg">
+
+<div class="scroll-progress"></div>
+
+<nav>
+<strong>AJCE Marketing Mix</strong>
+<ul>
+<li><a href="#intro">Home</a></li>
+<li><a href="#product">Product</a></li>
+<li><a href="#price">Price</a></li>
+<li><a href="#place">Place</a></li>
+<li><a href="#promotion">Promotion</a></li>
+<li><a href="#analysis">Analysis</a></li>
+<li><a href="#conclusion">Conclusion</a></li>
+</ul>
+</nav>
+
+<header class="hero">
+<div class="reveal">
+<h1>Amal Jyothi College of Engineering</h1>
+<p>Marketing Mix (4Ps) Case Study – Student Perspective</p>
+</div>
+</header>
+
+<main>
+<section id="intro" class="reveal">
+<div class="glass-card">
+<h2 style="text-align:center">Introduction</h2>
+<p>
+Introduction
+
+In the present competitive higher education sector, colleges must strategically manage their academic offerings and services to attract and retain students. The Marketing Mix (4Ps)—Product, Price, Place, and Promotion—helps institutions create value and build a strong brand image.
+This case study analyzes the marketing mix of Amal Jyothi College of Engineering from a student’s perspective. The study examines how the college delivers quality education, maintains competitive pricing, ensures accessibility, and promotes its brand. The analysis is presented through a structured HTML webpage to combine marketing knowledge with web design skills.</p>
+</div>
+</section>
+
+<section id="product" class="reveal">
+<div class="section-header"><h2>1. Product</h2></div>
+<div class="glass-card">
+<p>
+The college offers undergraduate and postgraduate programs in Engineering, Computer Applications, Management, and allied disciplines. The curriculum is industry-oriented and regularly updated under autonomous status. Qualified and experienced faculty members support students through mentoring and academic guidance.
+Infrastructure includes smart classrooms, advanced laboratories, a digital library, hostels, sports facilities, and campus-wide Wi-Fi. Student services such as placements, counselling, clubs, technical societies, and extracurricular activities enhance overall development.</p>
+</section>
+
+<section id="price" class="reveal">
+<div class="section-header"><h2>2. Price</h2></div>
+<div class="glass-card">
+<p>
+The tuition fee structure is competitive and comparable with similar private colleges in Kerala. Additional expenses include hostel, examination, transport, and laboratory fees. The college provides financial support through scholarships, fee concessions, and installment options.
+
+AJCE follows a value-based premium pricing strategy.
+</p>
+<table>
+<tr><th>Fee Component</th><th>Approximate Cost</th><th>Justification</th></tr>
+<tr><td>Tuition Fee</td><td>₹30,000 – ₹40,000</td><td>Faculty & curriculum</td></tr>
+<tr><td>Hostel</td><td>₹25,000</td><td>Accommodation</td></tr>
+<tr><td>Other</td><td>₹5,000</td><td>Labs & exams</td></tr>
+</table>
+</div>
+</section>
+
+<section id="place" class="reveal">
+  <div class="section-header"><h2>3. Place</h2></div>
+  <div class="glass-card">
+    <p>
+      The campus is located in a peaceful and accessible area, well connected by road transport.
+      Academic and administrative facilities are efficiently distributed across the campus.
+      The college uses offline, online, and hybrid learning modes supported by Learning Management Systems (LMS)
+      and digital portals. Convenient timings, organized campus layout, and online access to resources
+      improve student satisfaction.
+    </p>
+
+    <iframe width="100%" height="315"
+      src="https://www.youtube.com/embed/RpTeBB2lWKc?start=470"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<section id="promotion" class="reveal">
+<div class="section-header"><h2>4. Promotion</h2></div>
+<div class="glass-card">
+<p>
+The college promotes itself through print media, educational fairs, brochures, hoardings, and campus events. Digital promotion is done via the official website, social media platforms, and YouTube channels.
+
+Workshops, seminars, cultural programs, and community outreach strengthen public relations. Scholarships and merit-based admission benefits act as sales promotions. Word-of-mouth from alumni and students strongly supports the brand image.</p>
+</div>
+</section>
+
+<section id="analysis" class="reveal">
+<div class="section-header"><h2>Analysis & Evaluation</h2></div>
+<div class="glass-card">
+<h4>Strengths</h4>
+<ul class="styled-list">
+<li>Autonomous curriculum and quality faculty<li>
+<li>Strong infrastructure and placement support</li>
+<li>Active digital and offline promotion</li>
+</ul>
+<h4>Weaknesses</h4>
+<ul class="styled-list">
+<li>High additional costs for hostels and labs</li>
+<li>Limited international exposure</li>
+<li>Rural location may affect accessibility for some students</li>
+</ul>
+</div>
+</section>
+
+<section id="conclusion" class="reveal">
+<div class="glass-card">
+<h2 style="text-align:center">Conclusion</h2>
+<p>
+</p>The analysis shows that Amal Jyothi College of Engineering effectively applies the Marketing Mix to deliver quality education and build a strong institutional image. While the product quality and promotion strategies are strong, improvements in global exposure and cost management can further enhance competitiveness. Overall, the college demonstrates a well-balanced and effective marketing strategy from a student’s perspective.
+</div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Amal Jyothi College of Engineering</p>
+<p>
+<a href="https://www.ajce.in" target="_blank">Official Website</a>
+<a href="https://www.ajce.in/m/indexadm.html" target="_blank">Admissions</a>
+</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add("active");}
+    });
+  },{threshold:0.15});
+  document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+  window.addEventListener("scroll",()=>{
+    const h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+    document.querySelector(".scroll-progress").style.width=(window.scrollY/h)*100+"%";
+  });
+});
+</script>
+
+</body>
+</html>
